@@ -1,0 +1,6 @@
+@SmartGym.API_HostAddress = http://localhost:5058
+
+GET {{SmartGym.API_HostAddress}}/api/Member/members
+Accept: application/json
+
+###
