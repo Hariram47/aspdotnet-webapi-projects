@@ -223,7 +223,7 @@ dotnet test AutoCare.Tests
 
 **Hariram Subramanian**
 
-.NET Backend Developer
-Email: hariram.subramanian19@gmail.com
-GitHub: https://github.com/Hariram47
-LinkedIn: https://www.linkedin.com/in/hariram-subramanian-aa1699452/
+.NET Backend Developer (3 Years of Experience) | MSc Data Science, University of Trier
+**Email:** hariram.subramanian19@gmail.com
+**GitHub:** https://github.com/Hariram47
+**LinkedIn:** https://www.linkedin.com/in/hariram-subramanian-aa1699452/
